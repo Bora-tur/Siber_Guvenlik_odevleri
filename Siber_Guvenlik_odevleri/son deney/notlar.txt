@@ -1,0 +1,24 @@
+1) Ethernet 20664 paket QUİC TCP TLSv1.3
+
+2)Total Packets : 20664
+  Total Alerts  : 2
+  Known ARP IPs : 4
+
+3)canlıda interfaceden o anda olan trafiği izliyor kayıtlı dosyada daha
+önce gerçekleşmiş bir trafiği analiz ediyor.
+
+4)Arp ile arama yapılmış who has gibi tlsv1.2 ile client hello yapılmış http.request var ayrıca
+
+5)Threshholdsu 3 e ayarlayınca alarm sayısı 10 a çıktı tahammül azaldığı için 100 e çıkarınca
+ normal ayarlar gibi 2 alarm verdi
+
+6)Olay zamanı: 12:46
+  Kaynak/hedef ip SRC=172.16.107.29
+  Protokol ve Osi = mdns osi layer 7 application
+  Alarm Türü = HTTP_FLOOD_SUSPECT
+  Wireshark paket numarası = 225,247,14983
+  Gözlenen delil = 3 kere istek atılması
+  Alternatif normal açıklama =
+  Risk değerlendirmesi = 3 kere mdns atılmış tehlikeli olabilir
+  Önerilen müdahale = bu source a karşı dikkatli olunması
+
